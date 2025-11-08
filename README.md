@@ -4,9 +4,6 @@
 ## About
 A multiplayer web app where everyone shares the same 10×10 grid and each player can place **one Unicode character** (including emoji) in any empty cell. The board updates in real‑time, shows **online user count**, and supports an optional **1‑minute cooldown** and **time‑travel history** grouped by second.
 
-## Honest AI Disclosure
-This project was created with assistance from **ChatGPT (GPT‑5 Thinking)** for architecture, code generation, and documentation. The code was reviewed and tested locally by the author.
-
 ## Run Locally
 ```bash
 npm run setup
