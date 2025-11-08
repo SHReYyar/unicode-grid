@@ -1,0 +1,12 @@
+
+node_modules
+dist
+.env
+.DS_Store
+.vscode
+npm-debug.log*
+*.log
+client/node_modules
+server/node_modules
+client/dist
+server/dist
